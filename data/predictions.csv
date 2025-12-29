@@ -1,0 +1,2 @@
+water_level_cm,rain_mm,flow_m3s,humidity,hour,dayofyear,wl_3h_mean,rain_3h_sum,pred_label,pred_confidence
+120.0,20.0,3.0,85,12,150,110.0,25.0,Waspada,0.6
